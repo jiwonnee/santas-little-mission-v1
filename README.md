@@ -1,5 +1,3 @@
-[전체 디렉터리 구조 초안과 공통 컴포넌트 설계](docs/architecture/directory-structure.md)
-
 # 프로젝트 생성 및 물리 엔진 설치
 1. 프로젝트 폴더 생성 및 이용 <br>
 `npm create vite@latest santas-little-mission -- --template react` <br>
