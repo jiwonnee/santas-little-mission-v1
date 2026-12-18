@@ -1,0 +1,12 @@
+/* src/App.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #050814;
+  color: #ffffff;
+  overflow: hidden; /* 스페이스바나 방향키 입력 시 화면 스크롤 방지 */
+}
